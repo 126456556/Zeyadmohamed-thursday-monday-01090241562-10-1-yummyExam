@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yummy</title>
+<link rel="website icon" href="./image/image  weather01 (1).png">
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+<!-- Loading -->
+<div class="loading" id="loading">
+  <div class="spinner"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar-custom">
+  <button id="openSidebar"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- Sidebar -->
+<nav id="sidebar">
+  <i class="fa-solid fa-xmark close-btn"></i>
+ <h3>Yummy</h3>
+<span><img class="img" src="./image/image  weather01 (1).png" alt=""></span>
+  <ul>
+    <li onclick="getMeals()">Home</li>
+    <li onclick="showSearch()">Search</li>
+    <li onclick="getCategories()">Categories</li>
+    <li onclick="getArea()">Area</li>
+    <li onclick="getIngredients()">Ingredients</li>
+<li onclick="getContact()">Contact</li>
+  </ul>
+
+    <div class="mt-auto text-muted small pt-5">
+      <div class="socials mb-2 ">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter mx-2"></i>
+        <i class="fa-solid fa-globe"></i>
+      </div>
+      <div class="End">© 2019 All Rights Reserved.</div>
+    </div>
+</nav>
+
+<!-- Content -->
+<div id="content" class="container content-grid">
+
+</div>
+
+
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
